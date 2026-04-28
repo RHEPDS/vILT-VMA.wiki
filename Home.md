@@ -14,7 +14,7 @@ There are two identical labs:
 
 LAB A: https://catalog.demo.redhat.com/workshop/dacx4p
 
-LAB B: https://catalog.demo.redhat.com/workshop/4cjc8u
+LAB B: https://catalog.demo.redhat.com/workshop/g33p8e
 
 ### LAB Password: OpenShift
 
