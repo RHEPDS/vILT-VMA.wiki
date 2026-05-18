@@ -10,7 +10,7 @@ https://console.redhat.com/openshift/migration-assessment/assessments
 
 ## LAB Access
 
-LAB A: https://catalog.demo.redhat.com/workshop/n7z8ze
+LAB A: https://catalog.demo.redhat.com/workshop/w9c6pm
 
 ### LAB Password: OpenShift
 
