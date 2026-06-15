@@ -1,4 +1,4 @@
-Usefull links used in the workshop
+Useful links used in the workshop
 
 ## Install console for OpenShift 
 
@@ -8,9 +8,11 @@ https://console.redhat.com
 
 https://console.redhat.com/openshift/migration-assessment/assessments
 
-## LAB Access
+## LAB Access. --> LABS are available AFTER the end of the session !!!!
 
-LAB A: https://catalog.demo.redhat.com/workshop/w9c6pm
+LAB A: https://catalog.demo.redhat.com/workshop/sqtxbf
+
+LAB B: https://catalog.demo.redhat.com/workshop/sqtxbf
 
 ### LAB Password: OpenShift
 
