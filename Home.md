@@ -10,9 +10,9 @@ https://console.redhat.com/openshift/migration-assessment/assessments
 
 ## LAB Access. --> LABS are available AFTER the end of the session !!!!
 
-LAB A: https://catalog.demo.redhat.com/workshop/xc8yp5
+LAB A: https://catalog.demo.redhat.com/workshop/9sx4j7
 
-LAB B: https://catalog.demo.redhat.com/workshop/9fp2c4
+LAB B: https://catalog.demo.redhat.com/workshop/6w6rzd
 
 ### LAB Password: OpenShift
 
