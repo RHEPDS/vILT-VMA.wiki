@@ -12,7 +12,7 @@ https://console.redhat.com/openshift/migration-assessment/assessments
 
 LAB A: https://catalog.demo.redhat.com/workshop/9sx4j7
 
-LAB B: https://catalog.demo.redhat.com/workshop/6w6rzd
+LAB B: N/A
 
 ### LAB Password: OpenShift
 
