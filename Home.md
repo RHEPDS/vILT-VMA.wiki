@@ -1,18 +1,15 @@
-Useful links used in the workshop
+## Red Hat Tools - Links
 
-## Install console for OpenShift 
++ https://console.redhat.com/openshift/migration-advisor/assessments
++ https://console.redhat.com/openshift/migration-advisor/assessments/create
 
-https://console.redhat.com
+## RW Analytic tools
 
-## Web-based assessment
++ https://github.com/alfbach/amt
++ https://github.com/alfbach/AnalytX
++ https://github.com/alfbach/vmanalytic
 
-https://console.redhat.com/openshift/migration-assessment/assessments
+## install-config creation tool
 
-## LAB Access. --> LABS are available AFTER the end of the session !!!!
-
-LAB A: https://catalog.demo.redhat.com/workshop/9sx4j7
-
-LAB B: N/A
-
-### LAB Password: OpenShift
+https://github.com/alfbach/o-i-creation 
 
