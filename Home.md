@@ -5,15 +5,11 @@
 
 ## RW Analytic tools
 
-+ https://github.com/alfbach/amt
++ https://github.com/alfbach/vmt
 + https://github.com/alfbach/AnalytX
 + https://github.com/alfbach/vmanalytic
 
-an additional tool
+Red Hat Consulting Tool
 
 + https://github.com/linuxelitebr/rvtma-release
-
-## install-config creation tool
-
-https://github.com/alfbach/o-i-creation 
 
