@@ -5,7 +5,7 @@
 
 ## RW Analytic tools
 
-+ https://github.com/alfbach/vmt
++ https://github.com/alfslab/vmt
 + https://github.com/alfbach/AnalytX
 + https://github.com/alfbach/vmanalytic
 
